@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<!--
+  book.html: DESIGN MOCKUP of the booking restyle.
+  Nothing is submitted or stored. No <form>, no action, no POST, no localStorage.
+  The only links to the real booking app are the final "Continue to secure checkout" button
+  (https://book.efoil-florida.com/book) and the waiver link.
+  The stepper itself is NOT a SiFly section: on go-live it stays on the Vercel booking app
+  (book.efoil-florida.com) and the SiFly header Book button points there. See BOOKING-RESTYLE.md.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Book | eFoil Florida (design mockup)</title>
+<meta name="description" content="Design mockup of the eFoil Florida booking flow. Nothing is booked or submitted.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-book">
+<a class="skip" href="#main">Skip to content</a>
+<div class="mockup-banner" role="note"><strong>Design mockup.</strong> Nothing is booked or submitted. Dates and times are examples.</div>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="eFoil Florida home"><img src="https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ea2c1503-e9a8-4ce6-bceb-7bb1234e16c2/original.png" alt="eFoil Florida" width="122" height="68" onerror="this.onerror=null;this.src='https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ed5a484a-a61c-4c2c-ba2b-f6ea0dd82df9/original.svg'"></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span></label>
+    <nav class="nav" aria-label="Main">
+      <a href="lessons.html">Lessons</a>
+      <a href="tours.html">Rentals &amp; tours</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--sm btn--ghost nav-secondary" href="shop.html">Shop eFoils</a>
+      <a class="btn btn--sm nav-primary" href="book.html" aria-current="page">Book a Lesson</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- SIFLY: Hero (text-only "plain" hero; maps to SiFly Hero) -->
+<section class="hero hero--plain bk-hero" data-sifly="Hero">
+  <div class="wrap">
+    <span class="eyebrow">Fort Lauderdale &middot; 2 hours</span>
+    <h1>Book your session.</h1>
+    <p class="lede">Private. Instructor-led. No experience needed.</p>
+  </div>
+</section>
+
+<!-- NOT A SIFLY SECTION: the booking stepper needs the real booking app (Vercel / Next.js).
+     It is shown here only as a design mockup of the restyle. -->
+<section class="section bk" aria-label="Booking steps (mockup)">
+  <div class="wrap bk-layout">
+    <div class="bk-main">
+
+      <ol class="bk-steps" aria-label="Steps">
+        <li data-go="1"><span class="bk-num">1</span><span class="bk-lbl">Experience</span></li>
+        <li data-go="2"><span class="bk-num">2</span><span class="bk-lbl">Riders</span></li>
+        <li data-go="3"><span class="bk-num">3</span><span class="bk-lbl">Date &amp; time</span></li>
+        <li data-go="4"><span class="bk-num">4</span><span class="bk-lbl">Details</span></li>
+        <li data-go="5"><span class="bk-num">5</span><span class="bk-lbl">Review</span></li>
+      </ol>
+
+      <!-- Inputs below are example only. They are NOT inside a <form>; nothing is sent or stored. -->
+      <div class="bk-flow">
+
+        <!-- SIFLY: Feature Card Grid (experience cards; on SiFly this would only be a link grid to the booking app) -->
+        <div class="bk-step" id="step-1" data-step="1" role="group" aria-labelledby="h-1">
+          <h2 class="bk-h" id="h-1" tabindex="-1"><span class="bk-k">Step 1 of 5</span>Choose your experience</h2>
+          <div class="bk-exp" role="radiogroup" aria-labelledby="h-1">
+            <label class="opt opt--exp">
+              <input class="sr" type="radio" name="exp" value="lesson">
+              <span class="opt-body">
+                <span class="opt-media"><img src="https://media.siflyfoils.com/00000000-0000-0000-0000-00000005f1ff/93561f0a-e8fd-4ffc-90e5-b8cc319fa6ba/original.jpg/w1920?v=1" alt="" loading="lazy" style="object-position:center 55%"></span>
+                <span class="opt-text">
+                  <span class="eyebrow">Private lesson</span>
+                  <span class="opt-title">eFoil Lesson</span>
+                  <span class="opt-meta">120 min &middot; Fort Lauderdale &middot; Up to 3 guests</span>
+                  <span class="opt-foot"><span class="price">From $350</span><span class="opt-sub">$350 &middot; $550 &middot; $700 for 1 / 2 / 3</span></span>
+                </span>
+              </span>
+            </label>
+            <label class="opt opt--exp">
+              <input class="sr" type="radio" name="exp" value="tour">
+              <span class="opt-body">
+                <span class="opt-media"><img src="https://media.siflyfoils.com/00000000-0000-0000-0000-00000005f1ff/5a12f944-153b-4be8-a70f-bcb257b33f0a/original.jpg/w1920?v=1" alt="" loading="lazy" style="object-position:center 40%"></span>
+                <span class="opt-text">
+                  <span class="eyebrow">Guided &middot; for riders who fly</span>
+                  <span class="opt-title">Rentals &amp; tours</span>
+                  <span class="opt-meta">120 min &middot; Fort Lauderdale &middot; Up to 3 guests</span>
+                  <span class="opt-foot"><span class="price">From $300</span><span class="opt-sub">$300 &middot; $500 &middot; $650 for 1 / 2 / 3</span></span>
+                </span>
+              </span>
+            </label>
+          </div>
+          <p class="bk-trust">Taught by Tyler &middot; CPR &amp; First-Aid Certified &middot; Florida Boater&rsquo;s Card</p>
+          <p class="bk-err" id="err-1" role="alert" hidden>Pick an experience to continue.</p>
+        </div>
+
+        <div class="bk-step" id="step-2" data-step="2" role="group" aria-labelledby="h-2">
+          <h2 class="bk-h" id="h-2" tabindex="-1"><span class="bk-k">Step 2 of 5</span>How many riders?</h2>
+          <div class="bk-count">
+            <button type="button" class="bk-pm" id="minus" aria-label="Fewer riders">&minus;</button>
+            <output class="bk-n" id="riders" aria-live="polite" aria-label="Riders">1</output>
+            <button type="button" class="bk-pm" id="plus" aria-label="More riders">+</button>
+            <div class="bk-live"><span class="bk-live-k">Total</span><span class="price" id="live-price" aria-live="polite">&mdash;</span></div>
+          </div>
+          <p class="bk-note">Priced per group. Up to 3 riders.</p>
+        </div>
+
+        <div class="bk-step" id="step-3" data-step="3" role="group" aria-labelledby="h-3">
+          <h2 class="bk-h" id="h-3" tabindex="-1"><span class="bk-k">Step 3 of 5</span>Pick a date</h2>
+          <p class="bk-note"><span class="bk-tag">Example availability</span></p>
+          <div class="bk-days" id="days" role="radiogroup" aria-label="Date (example availability)">
+            <noscript><p class="bk-note">Dates appear here. You can also pick your date on the live booking page at the last step.</p></noscript>
+          </div>
+          <p class="bk-hint" aria-hidden="true">Swipe for more dates &rarr;</p>
+          <h3 class="bk-h3" id="time-h">Pick a time</h3>
+          <div class="bk-times" role="radiogroup" aria-labelledby="time-h">
+            <label class="opt opt--slot"><input class="sr" type="radio" name="time" value="Sunrise"><span class="opt-body"><b>Sunrise</b><span>Up to 3 riders</span></span></label>
+            <label class="opt opt--slot"><input class="sr" type="radio" name="time" value="8:00 AM"><span class="opt-body"><b>8:00 AM</b><span>Up to 3 riders</span></span></label>
+            <label class="opt opt--slot"><input class="sr" type="radio" name="time" value="10:30 AM"><span class="opt-body"><b>10:30 AM</b><span>Up to 3 riders</span></span></label>
+            <label class="opt opt--slot"><input class="sr" type="radio" name="time" value="1:00 PM"><span class="opt-body"><b>1:00 PM</b><span>Up to 3 riders</span></span></label>
+            <label class="opt opt--slot"><input class="sr" type="radio" name="time" value="3:30 PM"><span class="opt-body"><b>3:30 PM</b><span>Up to 3 riders</span></span></label>
+            <label class="opt opt--slot"><input class="sr" type="radio" name="time" value="Sunset"><span class="opt-body"><b>Sunset</b><span>Up to 3 riders</span></span></label>
+          </div>
+          <p class="bk-note">Meet at Sunrise Paddleboards, 2520 N Federal Hwy, Fort Lauderdale. Miami Beach (+$50) or delivery picked at checkout.</p>
+          <p class="bk-note">Need it within 24 hours? Call or text <a href="tel:+19544803725">(954) 480-3725</a>.</p>
+          <p class="bk-err" id="err-3" role="alert" hidden>Pick a date and a time to continue.</p>
+        </div>
+
+        <div class="bk-step" id="step-4" data-step="4" role="group" aria-labelledby="h-4">
+          <h2 class="bk-h" id="h-4" tabindex="-1"><span class="bk-k">Step 4 of 5</span>Your details</h2>
+          <p class="bk-note"><span class="bk-tag">Example only</span> Nothing you type is sent or saved.</p>
+          <div class="bk-fields">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" type="text" autocomplete="off"></div>
+            <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="off"></div>
+            <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="off"></div>
+          </div>
+          <fieldset class="bk-spot">
+            <legend>Meeting spot</legend>
+            <label class="opt opt--row"><input class="sr" type="radio" name="spot" value="ftl" checked><span class="opt-body"><b>Fort Lauderdale dock</b><span>Sunrise Paddleboards</span></span></label>
+            <label class="opt opt--row"><input class="sr" type="radio" name="spot" value="miami"><span class="opt-body"><b>Miami Beach</b><span>+$50</span></span></label>
+            <label class="opt opt--row"><input class="sr" type="radio" name="spot" value="delivery"><span class="opt-body"><b>Deliver to me</b><span>Floating dock or private beach</span></span></label>
+          </fieldset>
+          <div class="field"><label for="f-notes">Notes <span class="muted">(optional)</span></label><textarea id="f-notes" rows="3" autocomplete="off"></textarea></div>
+        </div>
+
+        <div class="bk-step" id="step-5" data-step="5" role="group" aria-labelledby="h-5">
+          <h2 class="bk-h" id="h-5" tabindex="-1"><span class="bk-k">Step 5 of 5</span>Review</h2>
+          <div class="bk-review">
+            <dl class="bk-sum">
+              <div><dt>Experience</dt><dd data-s="exp">&mdash;</dd></div>
+              <div><dt>Riders</dt><dd data-s="riders">&mdash;</dd></div>
+              <div><dt>Date</dt><dd data-s="date">&mdash;</dd></div>
+              <div><dt>Time</dt><dd data-s="time">&mdash;</dd></div>
+              <div><dt>Meeting spot</dt><dd data-s="spot">&mdash;</dd></div>
+              <div class="bk-sum-total"><dt>Total</dt><dd><span data-s="total">&mdash;</span><span class="bk-sum-note" data-s="note"></span></dd></div>
+            </dl>
+            <ul class="bk-incl" aria-label="Included">
+              <li>4K video</li><li>Life jacket</li><li>Helmet</li>
+            </ul>
+            <p class="bk-note">Every rider signs the <a href="https://book.efoil-florida.com/demo-day-waiver">liability waiver</a>.</p>
+            <a class="btn btn--hero-primary bk-checkout" href="https://book.efoil-florida.com/book">Continue to secure checkout</a>
+            <p class="bk-note bk-live-note">Opens the live booking page (book.efoil-florida.com). This mockup does not carry your picks over; you choose them again there.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bk-nav" id="bk-nav" hidden>
+        <button type="button" class="btn btn--ghost" id="back">Back</button>
+        <button type="button" class="btn" id="next">Continue</button>
+      </div>
+    </div>
+
+    <aside class="bk-aside" aria-label="Your booking">
+      <div class="bk-card">
+        <span class="eyebrow eyebrow--accent">Your booking</span>
+        <p class="bk-aside-exp" data-s="exp">Choose an experience</p>
+        <p class="bk-aside-line"><span data-s="riders">1 rider</span> <span data-s="when"></span></p>
+        <p class="bk-aside-total"><span class="price" data-s="total">&mdash;</span></p>
+        <p class="bk-aside-note" data-s="note"></p>
+        <ul class="bk-incl bk-incl--sm" aria-label="Included"><li>4K video</li><li>Life jacket</li><li>Helmet</li></ul>
+        <p class="bk-aside-note">Mockup. Nothing is booked.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- SIFLY: CTA Band -->
+<section class="cta on-dark" data-sifly="CTA Band">
+  <div class="wrap">
+    <h2>Questions? Call Tyler.</h2>
+    <div class="actions">
+      <a class="btn btn--light" href="tel:+19544803725">Call</a>
+      <a class="btn btn--ghost-light" href="sms:+19544803725">Text</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><img src="https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ea2c1503-e9a8-4ce6-bceb-7bb1234e16c2/original.png" alt="eFoil Florida" width="120" height="66" loading="lazy" onerror="this.onerror=null;this.src='https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ed5a484a-a61c-4c2c-ba2b-f6ea0dd82df9/original.svg'"></div>
+      <div>
+        <h4>Visit</h4>
+        <address>Sunrise Paddleboards<br>2520 N Federal Hwy<br>Fort Lauderdale, FL 33305</address>
+      </div>
+      <div class="foot-contact">
+        <h4>Contact</h4>
+        <a href="tel:+19544803725">(954) 480-3725</a><br>
+        <a href="mailto:efoilfl@gmail.com">efoilfl@gmail.com</a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="product-stellar-x.html">Stellar X</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="tours.html">Rentals &amp; tours</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 eFoil Florida</span><span>Authorized SiFly dealer</span></div>
+  </div>
+</footer>
+<!-- Phone sticky bar on this page: Call + live total + Continue (replaces Call + Book, since you are already booking) -->
+<div class="action-bar bk-bar">
+  <a class="btn btn--ghost" href="tel:+19544803725">Call</a>
+  <div class="bk-bar-total"><span class="bk-bar-k" data-s="bar-label">Total</span><span class="price" data-s="total">&mdash;</span></div>
+  <a class="btn" id="bar-next" href="#step-5">Continue</a>
+</div>
+<script src="book.js" defer></script>
+</body>
+</html>
