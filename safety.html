@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>eFoil Safety Gear | eFoil Florida</title>
+<meta name="description" content="The safety gear we trust on every eFoil lesson: Jetpilot F-86 Sabre life jacket and Ride Engine Universe Helmet V2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Product photos are studio shots on white, not SiFly board renders.
+     Override the shop card's dark panel + mix-blend so the gear stays true to color. */
+  .gear { align-items: stretch; }
+  .gear-card {
+    display: flex; flex-direction: column;
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: var(--radius); overflow: hidden;
+  }
+  .gear-media {
+    background: #f7f7f5; aspect-ratio: 1 / 1; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .gear-media img {
+    width: 90%; height: 90%; object-fit: contain;
+  }
+  @media (min-width: 900px) {
+    .gear-media { aspect-ratio: 4 / 3; }
+    .gear-media img { width: 80%; height: 92%; }
+  }
+  .gear-body {
+    display: flex; flex-direction: column; flex: 1;
+    padding: 24px 22px 22px;
+  }
+  .gear-body h2 { font-size: clamp(22px, 4vw, 28px); letter-spacing: -0.03em; }
+  .gear-body .price { display: block; margin-top: 10px; font-size: 22px; }
+  .gear-meta { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .gear-features {
+    list-style: none; margin: 18px 0 0; padding: 0;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .gear-features li {
+    position: relative; padding-left: 16px;
+    font-size: 15px; line-height: 1.4; color: var(--ink);
+  }
+  .gear-features li::before {
+    content: ""; position: absolute; left: 0; top: .55em;
+    width: 6px; height: 6px; border-radius: 1px; background: var(--accent);
+  }
+  .gear-actions { margin-top: auto; padding-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .gear-actions .btn { width: 100%; }
+  .gear-alt { font-size: 13px; color: var(--muted); text-align: center; min-height: 1.3em; }
+  .gear-alt a { color: var(--muted); text-underline-offset: 3px; }
+  .gear-alt a:hover { color: var(--ink); }
+  .price-note { margin-top: 28px; color: var(--muted); font-size: 13px; }
+  /* Keep name, price and Shop on the first screen at laptop widths. */
+  .hero--plain .wrap { padding-top: 48px; padding-bottom: 32px; }
+  .section.gear-section { padding-top: 40px; padding-bottom: 56px; }
+  @media (min-width: 900px) {
+    .gear-body { padding: 28px 28px 26px; }
+    .hero--plain h1 { max-width: 12ch; }
+    .hero--plain .wrap { padding-top: 80px; padding-bottom: 48px; }
+    .section.gear-section { padding-top: 56px; padding-bottom: 80px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="eFoil Florida home"><img src="https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ea2c1503-e9a8-4ce6-bceb-7bb1234e16c2/original.png" alt="eFoil Florida" width="122" height="68" onerror="this.onerror=null;this.src='https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ed5a484a-a61c-4c2c-ba2b-f6ea0dd82df9/original.svg'"></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span></label>
+    <nav class="nav" aria-label="Main">
+      <a href="lessons.html">Lessons</a>
+      <a href="tours.html">Rentals &amp; tours</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--sm btn--ghost nav-secondary" href="shop.html">Shop eFoils</a>
+      <a class="btn btn--sm nav-primary" href="https://book.efoil-florida.com/book">Book a Lesson</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero hero--plain">
+  <div class="wrap">
+    <span class="eyebrow">Safety gear</span>
+    <h1>Ride safe.</h1>
+    <p class="lede">The gear we trust on every lesson.</p>
+  </div>
+</section>
+
+<section class="section section--mist gear-section">
+  <div class="wrap">
+    <div class="grid grid--2 gear">
+
+      <article class="gear-card">
+        <div class="gear-media">
+          <img src="safety-img/vest-f86-sabre.svg" alt="Jetpilot F-86 Sabre Flight Coast Guard approved vest in navy" width="1600" height="1600">
+        </div>
+        <div class="gear-body">
+          <span class="eyebrow">Life jacket</span>
+          <h2>Jetpilot F-86 Sabre</h2>
+          <span class="price">$149.95</span>
+          <p class="gear-meta">Navy, White, Black &middot; XS–2XL</p>
+          <ul class="gear-features">
+            <li>U.S. Coast Guard approved</li>
+            <li>15-panel, side-entry fit</li>
+            <li>Aero Jet and Jet-Foam panels for buoyancy and impact protection</li>
+          </ul>
+          <div class="gear-actions">
+            <a class="btn" href="https://jetpilot.com/products/f-86-sabre-flight-coast-guard-approved-vest-navy" target="_blank" rel="noopener">Shop</a>
+            <p class="gear-alt"><a href="https://www.amazon.com/Jet-Pilot-Flight-Neoprene-Charcoal/dp/B0DSXYH5NS" target="_blank" rel="noopener">Also on Amazon</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="gear-card">
+        <div class="gear-media">
+          <img src="safety-img/universe-helmet-v2.svg" alt="Ride Engine Universe Helmet V2 in black" width="1600" height="1600">
+        </div>
+        <div class="gear-body">
+          <span class="eyebrow">Helmet</span>
+          <h2>Universe Helmet V2</h2>
+          <span class="price">$89.00</span>
+          <p class="gear-meta">Black, Green, Grey &middot; S, M, L</p>
+          <ul class="gear-features">
+            <li>CE-approved to EN 1385 standards</li>
+            <li>ABS impact-resistant shell</li>
+            <li>Perfect Fit dial adjustment</li>
+          </ul>
+          <div class="gear-actions">
+            <a class="btn" href="https://rideengine.com/products/universe-helmet-v2" target="_blank" rel="noopener">Shop</a>
+            <p class="gear-alt" aria-hidden="true">&nbsp;</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="price-note">Prices from the seller as of Dec 6, 2026.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Let’s ride.</h2>
+    <div class="actions">
+      <a class="btn btn--light" href="https://book.efoil-florida.com/book">Book a Lesson</a>
+      <a class="btn btn--ghost-light" href="https://book.efoil-florida.com/book">Continue to checkout</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><img src="https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ea2c1503-e9a8-4ce6-bceb-7bb1234e16c2/original.png" alt="eFoil Florida" width="120" height="66" loading="lazy" onerror="this.onerror=null;this.src='https://media.siflyfoils.com/e2858990-abd1-464f-817a-a09cb7f299a8/ed5a484a-a61c-4c2c-ba2b-f6ea0dd82df9/original.svg'"></div>
+      <div>
+        <h4>Visit</h4>
+        <address>Sunrise Paddleboards<br>2520 N Federal Hwy<br>Fort Lauderdale, FL 33305</address>
+      </div>
+      <div class="foot-contact">
+        <h4>Contact</h4>
+        <a href="tel:+19544803725">(954) 480-3725</a><br>
+        <a href="mailto:efoilfl@gmail.com">efoilfl@gmail.com</a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="safety.html" aria-current="page">Safety</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="https://book.efoil-florida.com/book">Book</a></li>
+          <li><a href="tours.html">Rentals &amp; tours</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 eFoil Florida</span><span>Authorized SiFly dealer</span></div>
+  </div>
+</footer>
+<div class="action-bar">
+  <a class="btn btn--ghost" href="https://book.efoil-florida.com/book">Book a Lesson</a>
+  <a class="btn" href="https://book.efoil-florida.com/book">Continue to checkout</a>
+</div>
+</body>
+</html>
